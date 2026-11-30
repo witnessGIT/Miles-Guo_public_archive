@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **389**
+- Open tasks: **388**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **389 open; processing after legacy completion; 250 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **388 open; processing after legacy completion; 251 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-07 autonomy and land ownership video (`SC_GWINS_LIST2_53_20190507`) now has exact-identity YouTube and 883-second Rumble playback locators. GWINS page 316 binds the date, full title, source id and both outbound URLs; both platforms returned public oEmbed video iframes.
 
 The 2019-05-05 Guo/Bannon trade-agreement discussion (`SC_GWINS_LIST2_53_20190505`) now has an exact-id 2,247-second Rumble playback locator. GWINS page 314 binds the date, title, source id and outbound URL; Rumble public oEmbed confirms a video iframe. The alternate Odysee URL is retained as unverified.
 
