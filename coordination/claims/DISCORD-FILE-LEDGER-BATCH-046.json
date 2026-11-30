@@ -1,0 +1,41 @@
+{
+  "task_id": "DISCORD-FILE-LEDGER-BATCH-046",
+  "agent_id": "codex-discord-ledger-agent-50",
+  "claimed_at": "2026-11-30T08:22:46Z",
+  "base_commit": "5b1d4c6334b0e8f8a0584d82ede409f135aa3969",
+  "status": "claimed",
+  "workflow_mode": "discord-file-ledger-v1",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "stage": "discord_file_ledger_review",
+  "channel_ids": [
+    "821933739307040801",
+    "821933739307040805",
+    "821935940497965088",
+    "821991750901694514",
+    "828511345120903168"
+  ],
+  "attachment_ids": [
+    "836624797919346698",
+    "827911021061865523",
+    "827911037578772531",
+    "827911121976819722",
+    "827911124459978762",
+    "827911126300753920",
+    "834112573791010826",
+    "835469031796113408",
+    "836150197254881351",
+    "836576599298015252",
+    "838165218995208232",
+    "839727729409785936",
+    "842302555946352650",
+    "829344307633717248",
+    "869909102581665842",
+    "835309414452822066",
+    "828866672840015892",
+    "832229328225304586",
+    "869911150177943602"
+  ],
+  "static_claim_lease_hours": 24,
+  "scope": "Check 19 remaining document attachment IDs recovered from historical Discord scan output; prioritize T and Y/YZ and preserve unknown binary relation."
+}
