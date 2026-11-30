@@ -1,0 +1,12 @@
+{
+  "task_id": "DISCORD-SOURCE-ACCESS-20261130",
+  "agent_id": "codex-discord-file-ledger-agent-50",
+  "claimed_at": "2026-11-30T01:22:44Z",
+  "base_commit": "415be3345004fa5ea6f84273ce9979c559141325",
+  "status": "in_progress",
+  "workflow_mode": "discord-file-ledger-source-access-v1",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "stage": "source_access_audit",
+  "scope": "Document non-interactive Discord channel access failure without making per-file claims or changing the ledger."
+}
