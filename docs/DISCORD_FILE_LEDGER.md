@@ -7,15 +7,15 @@ This ledger records per-file decisions for attachments discovered in Discord ser
 Source access check (2026-11-30): a read-only visit to the archived-text channel redirected to Discord login in the selected browser profile. The source is temporarily unreachable in this session. No login, download, save dialog, permission prompt or retry was attempted. The ledger count and all per-file statuses remain unchanged; this does not assert that any attachment is missing. See `data/source_page_evidence/discord/discord_source_access_attempts.jsonl`.
 
 
-- Fully scanned attachment occurrences reported by the channel audit: **590**
-- Unique normalized filenames reported by the channel audit: **505**
-- Ledger rows: **502**
-- Distinct Discord attachment IDs in those rows: **502**
-- Distinct normalized filenames in those rows: **430**
+- Attachment occurrences reported by the initial selected-channel audit: **590**
+- Unique normalized filenames reported by that selected-channel audit: **505**
+- Ledger rows: **552**
+- Distinct Discord attachment IDs in those rows: **552**
+- Distinct normalized filenames in those rows: **480**
 - Ledger entries marked `imported_corrected`: **130**
 - Ledger entries marked `imported_source_original`: **0**
 - Ledger entries marked `pending_review`: **69**
-- Ledger entries marked `unreachable`: **56**
+- Ledger entries marked `unreachable`: **106**
 - Ledger entries marked `non_fulltext_summary`: **1**
 - Ledger entries marked `alternate_version_preserved`: **51**
 - Ledger entries marked `duplicate_exact`: **27**
@@ -29,6 +29,8 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 - Confirmed unrepresented filenames in the historical `GTV听写文本` scan alone: **150** of 242 distinct names. The server-wide remainder is **not yet computable** from the available itemized scans.
 
 Batch 042 reconstructed 42 distinct attachment names and IDs from the 2026-11-05 read-only scan of the Discord chat room. Each historical signed CDN URL was checked once with a noninteractive HTTP HEAD request; all 42 returned 404. They are registered as temporarily `unreachable` with null checksums and unverified content identity, not classified as transcripts or absent media. The itemized checks are in `data/source_page_evidence/discord/discord_historical_chat_access_attempts.jsonl`. This batch checked 42 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 non-fulltext files, found 42 temporarily unreachable files, and left 69 pending reviews. The earlier 89-name remainder was an invalid subtraction across different inventories; see the reconciliation note below.
+
+Batch 044 registered 50 previously unrepresented unique filenames from the original-transcript room, including 20 T-prefixed files. All 50 historical signed CDN URLs returned 404 on one noninteractive HTTP HEAD check each, so their file and text checksums, completeness, exact video identity and version relationship remain unverified. T-prefixed files retain the required `human_proofread_corrected` stage, but no unreadable file was imported or presented as verified full text. Itemized checks are in `data/source_page_evidence/discord/discord_historical_primary_access_attempts.jsonl`. This batch checked 50, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 verified non-fulltext files, found 50 temporarily unreachable files, and left 69 pending reviews.
 
 Batch 043 registered another 14 previously unrepresented unique filenames from the historical scan, including three Y-prefixed documents and a GTV-named document. One noninteractive HTTP HEAD request per historical signed CDN URL returned 404, so each is temporarily `unreachable` with null checksums and unverified content identity; none was treated as full text. Itemized checks are in `data/source_page_evidence/discord/discord_historical_attachment_access_attempts.jsonl`. This batch checked 14 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 verified non-fulltext files, found 14 temporarily unreachable files, and left 69 pending reviews.
 
