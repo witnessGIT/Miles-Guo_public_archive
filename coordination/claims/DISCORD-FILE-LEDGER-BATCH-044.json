@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-ledger-agent-50",
   "claimed_at": "2026-11-30T06:29:56Z",
   "base_commit": "567e71991e6c2defbfe345e7eea7be5d8f84873e",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-file-ledger-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -64,5 +64,7 @@
     "839968775590903808"
   ],
   "static_claim_lease_hours": 24,
-  "scope": "Register and independently check 50 previously unrepresented unique original-transcript room attachments recovered from historical read-only scans, prioritizing 20 T-prefixed files."
+  "scope": "Register and independently check 50 previously unrepresented unique original-transcript room attachments recovered from historical read-only scans, prioritizing 20 T-prefixed files.",
+  "completed_at": "2026-11-30T06:33:06Z",
+  "result_commit": "b04f37ce4deaa084399bfc9129de899ba04e4e41"
 }
