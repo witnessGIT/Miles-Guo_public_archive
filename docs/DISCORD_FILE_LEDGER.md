@@ -9,13 +9,13 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 
 - Attachment occurrences reported by the initial selected-channel audit: **590**
 - Unique normalized filenames reported by that selected-channel audit: **505**
-- Ledger rows: **602**
-- Distinct Discord attachment IDs in those rows: **602**
-- Distinct normalized filenames in those rows: **492**
+- Ledger rows: **621**
+- Distinct Discord attachment IDs in those rows: **621**
+- Distinct normalized filenames in those rows: **504**
 - Ledger entries marked `imported_corrected`: **130**
 - Ledger entries marked `imported_source_original`: **0**
 - Ledger entries marked `pending_review`: **69**
-- Ledger entries marked `unreachable`: **156**
+- Ledger entries marked `unreachable`: **175**
 - Ledger entries marked `non_fulltext_summary`: **1**
 - Ledger entries marked `alternate_version_preserved`: **51**
 - Ledger entries marked `duplicate_exact`: **27**
@@ -29,6 +29,8 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 - Confirmed unrepresented filenames in the historical `GTV听写文本` scan alone: **150** of 242 distinct names. The server-wide remainder is **not yet computable** from the available itemized scans.
 
 Batch 042 reconstructed 42 distinct attachment names and IDs from the 2026-11-05 read-only scan of the Discord chat room. Each historical signed CDN URL was checked once with a noninteractive HTTP HEAD request; all 42 returned 404. They are registered as temporarily `unreachable` with null checksums and unverified content identity, not classified as transcripts or absent media. The itemized checks are in `data/source_page_evidence/discord/discord_historical_chat_access_attempts.jsonl`. This batch checked 42 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 non-fulltext files, found 42 temporarily unreachable files, and left 69 pending reviews. The earlier 89-name remainder was an invalid subtraction across different inventories; see the reconciliation note below.
+
+Batch 046 checked the 19 remaining document attachment IDs recoverable from the historical Discord scan outputs, including one T-prefixed file and twelve Y/YZ key-point candidates. Twelve filenames were new to the ledger; seven matched existing names without proven binary equality. All 19 historical signed CDN URLs returned 404 on one noninteractive HTTP HEAD request each, so every file remains temporarily `unreachable` with null checksums and unverified content identity. No Y/YZ candidate was treated as full text. Itemized checks were appended to `data/source_page_evidence/discord/discord_historical_attachment_access_attempts.jsonl`. This batch checked 19, imported 0, found 0 proven exact duplicates, preserved 0 proven alternate versions, excluded 0 verified non-fulltext files, found 19 temporarily unreachable files, and left 69 pending reviews. The available historical URL-bearing scan outputs for document formats are now exhausted; the GTV name-only inventory still has 150 unrepresented filenames without attachment IDs or URLs.
 
 Batch 045 checked 50 more distinct attachment IDs from the original-transcript room, including 29 T-prefixed uploads. Twelve filenames were new to the ledger; 38 matched existing normalized filenames, but no exact-duplicate or alternate-version conclusion was made without file bytes. All 50 historical signed CDN URLs returned 404 on one noninteractive HTTP HEAD request each. They are temporarily `unreachable` with null checksums and unverified content identity; the T files retain `human_proofread_corrected` stage. Itemized checks were appended to `data/source_page_evidence/discord/discord_historical_primary_access_attempts.jsonl`. This batch checked 50, imported 0, found 0 proven exact duplicates, preserved 0 proven alternate versions, excluded 0 verified non-fulltext files, found 50 temporarily unreachable files, and left 69 pending reviews.
 
