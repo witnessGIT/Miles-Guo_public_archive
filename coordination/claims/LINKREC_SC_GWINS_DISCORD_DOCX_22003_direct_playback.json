@@ -1,0 +1,15 @@
+{
+  "task_id": "LINKREC_SC_GWINS_DISCORD_DOCX_22003_direct_playback",
+  "agent_id": "codex-discord-link-recovery-00-2",
+  "claimed_at": "2026-11-30T14:59:45Z",
+  "base_commit": "c4e1188ade48872e0fef86e7520997a3b138c23b",
+  "status": "claimed",
+  "workflow_mode": "discord-direct-playback-recovery-v1",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "stage": "direct_playback_source_recovery",
+  "record_id": "SC_GWINS_DISCORD_DOCX_22003",
+  "queue_phase": "deferred_after_legacy",
+  "static_claim_lease_hours": 24,
+  "scope": "Recover exact 2019-05-15 part-1 clip playback locator, distinguish same-day sessions, preserve dead YouTube URL."
+}
