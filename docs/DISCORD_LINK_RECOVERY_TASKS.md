@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **388**
+- Open tasks: **387**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **388 open; processing after legacy completion; 251 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **387 open; processing after legacy completion; 252 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-08 trade-agreement and Guo Nine Points discussion (`SC_GWINS_LIST2_53_20190508`) now has an exact-id 976-second Rumble playback locator. GWINS page 317 binds the date, full title, source id and outbound URL; Rumble public oEmbed confirms a video iframe.
 
 The 2019-05-07 autonomy and land ownership video (`SC_GWINS_LIST2_53_20190507`) now has exact-identity YouTube and 883-second Rumble playback locators. GWINS page 316 binds the date, full title, source id and both outbound URLs; both platforms returned public oEmbed video iframes.
 
