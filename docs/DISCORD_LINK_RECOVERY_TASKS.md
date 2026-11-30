@@ -5,11 +5,17 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **394**
+- Open tasks: **391**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **394 open; processing after legacy completion; 245 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **391 open; processing after legacy completion; 248 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-01 Venezuela, Taiwan and Hong Kong discussion video (`SC_GWINS_LIST2_53_20190501`) now has an exact-id 2,305-second Rumble playback locator. GWINS page 310 binds the date, title, source id and outbound URL; Rumble public oEmbed confirms a video iframe.
+
+The 2019-05-02 Strait of Hormuz and ROL Foundation discussion video (`SC_GWINS_LIST2_53_20190502`) now has an exact-id 1,967-second Rumble playback locator. GWINS page 311 binds the date, title, source id and outbound URL; Rumble public oEmbed confirms a video iframe. The alternate Odysee locator returned HTTP 200 HTML without independently readable media metadata and remains unverified.
+
+The 2019-05-03 May 3 events in 2017 and 2018 recollection video (`SC_GWINS_LIST2_53_20190503`) now has an exact-id 3,377-second Rumble playback locator. GWINS page 312 binds the date, title, source id and outbound URL; Rumble public oEmbed confirms a video iframe. The alternate Odysee locator returned HTTP 200 HTML without independently readable media metadata and remains unverified.
 
 The 2019-04-24 report on three New York meetings and prayer for Zhang Jian video (`SC_GWINS_LIST2_54_20190424`) now has an exact-id 2,280-second Rumble playback locator. GWINS page 306 binds the date, title, source id and outbound URL; Rumble public oEmbed confirms a video iframe.
 
