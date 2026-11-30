@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-11-29T15:00:39Z",
   "base_commit": "4910be8c403e110d9b487ff14b0506cd3de37c4d",
-  "status": "in_progress",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -13,5 +13,7 @@
   "static_claim_lease_hours": 24,
   "scope": "Recover exact-identity playback locator for this independent source candidate; preserve failed locators.",
   "initial_claimed_at": "2026-11-28T13:04:40Z",
-  "renewal_note": "Owner renewed after a delayed batch interval; initial timestamp retained."
+  "renewal_note": "Owner renewed after a delayed batch interval; initial timestamp retained.",
+  "completed_at": "2026-11-30T00:07:11Z",
+  "result_commit": "3d44dfb32c240fe241bd3d66a8cd5b0df6367c21"
 }
