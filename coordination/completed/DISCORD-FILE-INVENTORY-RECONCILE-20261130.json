@@ -1,0 +1,15 @@
+{
+  "task_id": "DISCORD-FILE-INVENTORY-RECONCILE-20261130",
+  "agent_id": "codex-discord-ledger-agent-50",
+  "completed_at": "2026-11-30T04:26:36Z",
+  "result_commit": "6e998abf6fab8131ecaf59762ecc1a1d6adca937",
+  "outcome": "inventory_estimate_corrected",
+  "historical_gtv_attachment_occurrences": 245,
+  "historical_gtv_distinct_normalized_filenames": 242,
+  "gtv_names_in_ledger": 92,
+  "gtv_names_missing_from_ledger": 150,
+  "server_wide_missing_name_count": null,
+  "files_adjudicated": 0,
+  "evidence_ref": "data/source_page_evidence/discord/discord_historical_gtv_filename_inventory.jsonl",
+  "claim_protocol": "claim-protocol-v2"
+}
