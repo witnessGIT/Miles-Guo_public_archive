@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-ledger-agent-50",
   "claimed_at": "2026-11-30T08:22:46Z",
   "base_commit": "5b1d4c6334b0e8f8a0584d82ede409f135aa3969",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-file-ledger-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -37,5 +37,7 @@
     "869911150177943602"
   ],
   "static_claim_lease_hours": 24,
-  "scope": "Check 19 remaining document attachment IDs recovered from historical Discord scan output; prioritize T and Y/YZ and preserve unknown binary relation."
+  "scope": "Check 19 remaining document attachment IDs recovered from historical Discord scan output; prioritize T and Y/YZ and preserve unknown binary relation.",
+  "completed_at": "2026-11-30T08:25:51Z",
+  "result_commit": "1718cec0cb93de4f136823728756e58a309d2e3d"
 }
