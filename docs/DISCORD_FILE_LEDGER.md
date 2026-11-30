@@ -4,6 +4,9 @@ This ledger records per-file decisions for attachments discovered in Discord ser
 
 ## Current coverage
 
+Source access check (2026-11-30): a read-only visit to the archived-text channel redirected to Discord login in the selected browser profile. The source is temporarily unreachable in this session. No login, download, save dialog, permission prompt or retry was attempted. The ledger count and all per-file statuses remain unchanged; this does not assert that any attachment is missing. See `data/source_page_evidence/discord/discord_source_access_attempts.jsonl`.
+
+
 - Fully scanned attachment occurrences reported by the channel audit: **590**
 - Unique normalized filenames reported by the channel audit: **505**
 - Ledger rows: **446**
