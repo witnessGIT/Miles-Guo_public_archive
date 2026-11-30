@@ -9,13 +9,13 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 
 - Fully scanned attachment occurrences reported by the channel audit: **590**
 - Unique normalized filenames reported by the channel audit: **505**
-- Ledger rows: **488**
-- Distinct Discord attachment IDs in those rows: **488**
-- Distinct normalized filenames in those rows: **416**
+- Ledger rows: **502**
+- Distinct Discord attachment IDs in those rows: **502**
+- Distinct normalized filenames in those rows: **430**
 - Ledger entries marked `imported_corrected`: **130**
 - Ledger entries marked `imported_source_original`: **0**
 - Ledger entries marked `pending_review`: **69**
-- Ledger entries marked `unreachable`: **42**
+- Ledger entries marked `unreachable`: **56**
 - Ledger entries marked `non_fulltext_summary`: **1**
 - Ledger entries marked `alternate_version_preserved`: **51**
 - Ledger entries marked `duplicate_exact`: **27**
@@ -30,7 +30,9 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 
 Batch 042 reconstructed 42 distinct attachment names and IDs from the 2026-11-05 read-only scan of the Discord chat room. Each historical signed CDN URL was checked once with a noninteractive HTTP HEAD request; all 42 returned 404. They are registered as temporarily `unreachable` with null checksums and unverified content identity, not classified as transcripts or absent media. The itemized checks are in `data/source_page_evidence/discord/discord_historical_chat_access_attempts.jsonl`. This batch checked 42 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 non-fulltext files, found 42 temporarily unreachable files, and left 69 pending reviews. The earlier 89-name remainder was an invalid subtraction across different inventories; see the reconciliation note below.
 
-Inventory reconciliation (2026-11-30): the original 505-name figure was computed from a particular set of scanned channels, while the current 416 ledger names include files from channels outside that set. Subtracting 416 from 505 therefore understated the backlog. A recovered read-only scan of `GTV听写文本` alone lists 245 attachment occurrences and 242 normalized names; 150 of those names have no ledger row. The name-only inventory is in `data/source_page_evidence/discord/discord_historical_gtv_filename_inventory.jsonl`. It is a discovery aid, not file adjudication: attachment IDs, URLs, checksums and classifications remain unknown for these 150 names. The previous batch-042 completion record retains its historical 89 estimate but is superseded by this reconciliation.
+Batch 043 registered another 14 previously unrepresented unique filenames from the historical scan, including three Y-prefixed documents and a GTV-named document. One noninteractive HTTP HEAD request per historical signed CDN URL returned 404, so each is temporarily `unreachable` with null checksums and unverified content identity; none was treated as full text. Itemized checks are in `data/source_page_evidence/discord/discord_historical_attachment_access_attempts.jsonl`. This batch checked 14 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 verified non-fulltext files, found 14 temporarily unreachable files, and left 69 pending reviews.
+
+Inventory reconciliation (2026-11-30): the original 505-name figure was computed from a particular set of scanned channels, while the then-current 416 ledger names included files from channels outside that set. Subtracting 416 from 505 therefore understated the backlog. A recovered read-only scan of `GTV听写文本` alone lists 245 attachment occurrences and 242 normalized names; 150 of those names have no ledger row. The name-only inventory is in `data/source_page_evidence/discord/discord_historical_gtv_filename_inventory.jsonl`. It is a discovery aid, not file adjudication: attachment IDs, URLs, checksums and classifications remain unknown for these 150 names. The previous batch-042 completion record retains its historical 89 estimate but is superseded by this reconciliation.
 
 The previous estimate of 122 subtracted ledger rows from unique filenames, mixing two different counting units. The ledger has 63 rows beyond its 366 distinct normalized filenames, including alternate uploads and exact duplicates. Four contradictory duplicate rows that reused existing attachment IDs and binary checksums were removed in batch 032; the genuine distinct assignment-channel versions remain separately recorded. See `data/source_page_evidence/discord/discord_ledger_duplicate_attachment_audit.jsonl` for each retained and removed ID and checksum. The earlier 157-name remainder was also an estimate from unlike inventories and is superseded by the reconciliation above. The original 505-name scan is not stored as a complete itemized manifest, although 150 currently unrepresented GTV filenames can now be enumerated. Each future ledger row requires evidenced channel, attachment identity, filename, type, stage, checksum state, mapping, and final decision; unknown fields remain explicitly null or unverified when source access fails.
 
