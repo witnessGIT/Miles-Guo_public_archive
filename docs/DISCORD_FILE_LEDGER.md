@@ -9,12 +9,13 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 
 - Fully scanned attachment occurrences reported by the channel audit: **590**
 - Unique normalized filenames reported by the channel audit: **505**
-- Ledger rows: **446**
-- Distinct Discord attachment IDs in those rows: **446**
-- Distinct normalized filenames in those rows: **374**
+- Ledger rows: **488**
+- Distinct Discord attachment IDs in those rows: **488**
+- Distinct normalized filenames in those rows: **416**
 - Ledger entries marked `imported_corrected`: **130**
 - Ledger entries marked `imported_source_original`: **0**
 - Ledger entries marked `pending_review`: **69**
+- Ledger entries marked `unreachable`: **42**
 - Ledger entries marked `non_fulltext_summary`: **1**
 - Ledger entries marked `alternate_version_preserved`: **51**
 - Ledger entries marked `duplicate_exact`: **27**
@@ -25,7 +26,9 @@ Source access check (2026-11-30): a read-only visit to the archived-text channel
 - Ledger entries marked `machine_draft`: **1**
 - Ledger entries marked `irrelevant`: **18**
 - Entries still missing one historical checksum in repository provenance: **1**
-- Estimated normalized filenames not yet represented in this ledger: **131** (`505 - 374`)
+- Estimated normalized filenames not yet represented in this ledger: **89** (`505 - 416`)
+
+Batch 042 reconstructed 42 distinct attachment names and IDs from the 2026-11-05 read-only scan of the Discord chat room. Each historical signed CDN URL was checked once with a noninteractive HTTP HEAD request; all 42 returned 404. They are registered as temporarily `unreachable` with null checksums and unverified content identity, not classified as transcripts or absent media. The itemized checks are in `data/source_page_evidence/discord/discord_historical_chat_access_attempts.jsonl`. This batch checked 42 unique files, imported 0, found 0 exact duplicates, preserved 0 alternate versions, excluded 0 non-fulltext files, found 42 temporarily unreachable files, and left 69 pending reviews plus an estimated 89 unrepresented normalized filenames.
 
 The previous estimate of 122 subtracted ledger rows from unique filenames, mixing two different counting units. The ledger has 63 rows beyond its 366 distinct normalized filenames, including alternate uploads and exact duplicates. Four contradictory duplicate rows that reused existing attachment IDs and binary checksums were removed in batch 032; the genuine distinct assignment-channel versions remain separately recorded. See `data/source_page_evidence/discord/discord_ledger_duplicate_attachment_audit.jsonl` for each retained and removed ID and checksum. The 157 remaining names are a backlog estimate from the completed server inventory, not fabricated placeholder rows. The original 505-name scan is not stored as a complete itemized manifest, so the currently missing names cannot yet be enumerated individually. Each future run adds only files whose channel, attachment identity, filename, type, stage, checksum state, mapping, and final decision can be evidenced.
 
