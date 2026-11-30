@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-11-30T05:00:14Z",
   "base_commit": "477953fd7152adb501de04c1eae8152d6f00ac7f",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_53_20190508",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Recover exact-identity playback locator for this independent source candidate; preserve failed locators."
+  "scope": "Recover exact-identity playback locator for this independent source candidate; preserve failed locators.",
+  "completed_at": "2026-11-30T05:02:59Z",
+  "result_commit": "d24f65189ca3f7779c1346559956d053c5425e6f"
 }
