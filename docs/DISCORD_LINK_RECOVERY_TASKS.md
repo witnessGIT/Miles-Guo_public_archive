@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **382**
+- Open tasks: **381**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **382 open; processing after legacy completion; 257 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **381 open; processing after legacy completion; 258 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-25 G20 world-order video (`SC_GWINS_LIST2_52_20190525`) now has an exact-id 6,974-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 328 binds the full title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-05-23 Lu Renda interview (`SC_GWINS_LIST2_52_20190523`) now has an exact-id 3,659-second Rumble embed playback locator. GWINS page 327 binds date, title and outbound Rumble URL; Rumble public oEmbed and the embedded player returned HTTP 200. The Rumble detail page returned 403 and historical YouTube oEmbed 401, retained as restricted.
 
