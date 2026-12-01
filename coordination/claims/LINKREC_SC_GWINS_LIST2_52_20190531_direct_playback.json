@@ -1,0 +1,15 @@
+{
+  "task_id": "LINKREC_SC_GWINS_LIST2_52_20190531_direct_playback",
+  "agent_id": "codex-discord-link-recovery-00-2",
+  "claimed_at": "2026-12-01T06:56:18Z",
+  "base_commit": "35c21ce51664b9a0fc4171ee1cc93020a47b15f3",
+  "status": "claimed",
+  "workflow_mode": "discord-direct-playback-recovery-v1",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "stage": "direct_playback_source_recovery",
+  "record_id": "SC_GWINS_LIST2_52_20190531",
+  "queue_phase": "deferred_after_legacy",
+  "static_claim_lease_hours": 24,
+  "scope": "Verify exact 2019-05-31 Carrie Lam and Twitter ban video playback locator."
+}
