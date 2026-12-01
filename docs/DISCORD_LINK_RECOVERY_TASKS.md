@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **385**
+- Open tasks: **384**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **385 open; processing after legacy completion; 254 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **384 open; processing after legacy completion; 255 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-15 part-one SNOW/bull-ear clip (`SC_GWINS_DISCORD_DOCX_22003`) now has an exact-id 78-second Rumble playback locator. GWINS page 22003 binds the date, part identifier, title and outbound URL; Rumble public oEmbed confirms a video iframe. The historical YouTube URL returned 404 and remains preserved as unavailable.
 
 The 2019-05-10 50th-birthday and family discussion (`SC_GWINS_LIST2_53_20190510`) now has an exact-id 2,803-second Rumble playback locator. GWINS page 318 binds the date, full title, source id and outbound URL; Rumble public oEmbed confirms a video iframe. The alternate Odysee locator remains unverified.
 
