@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-01T00:30:29Z",
   "base_commit": "f00355e4d9c97c44bb6a02e6e9ae63622b1f6464",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_DISCORD_DOCX_323",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2019-05-19 part-one Hudson River playback locator and historical outbound links."
+  "scope": "Verify exact 2019-05-19 part-one Hudson River playback locator and historical outbound links.",
+  "completed_at": "2026-12-01T00:37:20Z",
+  "result_commit": "d27c9a77a"
 }
