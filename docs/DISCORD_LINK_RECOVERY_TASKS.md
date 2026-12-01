@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **379**
+- Open tasks: **378**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **379 open; processing after legacy completion; 260 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **378 open; processing after legacy completion; 261 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-06-10 safety/gifts video (`SC_GWINS_LIST2_51_20190610`) now has an exact-title YouTube playback locator and a 927-second Rumble embed alternate. GWINS page 335 binds the full title and both outbound URLs. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
 The 2019-06-01 safety/children future livestream (`SC_GWINS_LIST2_52_20190601`) now has an exact-id 2,399-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 330 binds the full title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
