@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **381**
+- Open tasks: **380**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **381 open; processing after legacy completion; 258 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **380 open; processing after legacy completion; 259 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-05-31 Carrie Lam/Twitter ban video (`SC_GWINS_LIST2_52_20190531`) now has an exact-id 4,666-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 329 binds the full title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-05-25 G20 world-order video (`SC_GWINS_LIST2_52_20190525`) now has an exact-id 6,974-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 328 binds the full title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
