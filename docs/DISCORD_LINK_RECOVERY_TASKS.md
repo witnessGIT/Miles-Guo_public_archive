@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **377**
+- Open tasks: **376**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **377 open; processing after legacy completion; 262 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **376 open; processing after legacy completion; 263 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-06-14 Carrie Lam/extradition bill video (`SC_GWINS_LIST2_51_20190614`) now has an exact-id 3,384-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 339 binds the full title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-06-12 Xisi livestream (`SC_GWINS_LIST2_51_20190612`) now has an exact-title 15,935-second Rumble embed playback locator. GWINS page 336 binds the final 8964 prison topic and outbound URL; the same-day `20190612_3` clip in a Discord spreadsheet was excluded. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
