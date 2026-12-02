@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **378**
+- Open tasks: **377**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **378 open; processing after legacy completion; 261 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **377 open; processing after legacy completion; 262 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-06-12 Xisi livestream (`SC_GWINS_LIST2_51_20190612`) now has an exact-title 15,935-second Rumble embed playback locator. GWINS page 336 binds the final 8964 prison topic and outbound URL; the same-day `20190612_3` clip in a Discord spreadsheet was excluded. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
 The 2019-06-10 safety/gifts video (`SC_GWINS_LIST2_51_20190610`) now has an exact-title YouTube playback locator and a 927-second Rumble embed alternate. GWINS page 335 binds the full title and both outbound URLs. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
