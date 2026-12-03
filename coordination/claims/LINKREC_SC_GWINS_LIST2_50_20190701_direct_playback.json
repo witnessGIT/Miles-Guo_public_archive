@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-03T03:02:55Z",
   "base_commit": "4f5e3da3c203e44fdb0fb9a0358f93e3431750b0",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_50_20190701",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2019-07-01 DC broadcast on Hong Kong protest playback locator, excluding 20190701_2."
+  "scope": "Verify exact 2019-07-01 DC broadcast on Hong Kong protest playback locator, excluding 20190701_2.",
+  "completed_at": "2026-12-03T03:06:30Z",
+  "result_commit": "5fd3e55ca"
 }
