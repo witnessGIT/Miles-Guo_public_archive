@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **373**
+- Open tasks: **372**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **373 open; processing after legacy completion; 266 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **372 open; processing after legacy completion; 267 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-06-20 Wang Yi Pandora box video (`SC_GWINS_LIST2_51_20190620`) now has an exact-id 4,044-second Rumble embed playback locator and reachable Odysee and YouTube video embeds. Discord XLSX row 0035 binds the matching YouTube title and GWINS page 343. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
 The 2019-06-18 June 21 demonstration video (`SC_GWINS_LIST2_51_20190618`) now has an exact-id 3,814-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 342 binds the title and both outbound URLs. The Rumble detail page returned 403 and remains preserved as restricted.
 
