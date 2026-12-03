@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-03T05:04:17Z",
   "base_commit": "d7899d0f92a752712097d8c03735a4f2f00e48fd",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_50_20190703",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2019-07-03 Washington car broadcast video playback locator."
+  "scope": "Verify exact 2019-07-03 Washington car broadcast video playback locator.",
+  "completed_at": "2026-12-03T05:08:26Z",
+  "result_commit": "78eeae0ca"
 }
