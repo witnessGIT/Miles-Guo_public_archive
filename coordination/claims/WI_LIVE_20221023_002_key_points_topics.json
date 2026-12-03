@@ -3,7 +3,7 @@
   "agent_id": "github-actions-cloud-key-points-46999878932",
   "claimed_at": "2026-12-03T00:05:12.657545+00:00",
   "base_commit": "60c79a2f4f7a9b3903b9b6ccde3c8b28f3d14bc0",
-  "status": "in_progress",
+  "status": "released",
   "workflow_mode": "continuous-worker-v2",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -22,5 +22,7 @@
   ],
   "scope": "Create evidence-grounded neutral key points and controlled topic assignments.",
   "reclaimed_expired_claim": true,
-  "static_claim_lease_hours": 24
+  "static_claim_lease_hours": 24,
+  "released_at": "2026-12-03T02:07:53.589361+00:00",
+  "release_reason": "Cloud key-point inference timed out after 7200 seconds; retained for retry"
 }
