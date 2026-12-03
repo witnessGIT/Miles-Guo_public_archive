@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **369**
+- Open tasks: **368**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **369 open; processing after legacy completion; 270 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **368 open; processing after legacy completion; 271 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-07-03 Washington car broadcast (`SC_GWINS_LIST2_50_20190703`) now has an exact-id 9,556-second Rumble embed playback locator and a reachable YouTube video embed. GWINS page 351 binds both URLs, and YouTube oEmbed independently matched the full English title. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-07-01 DC broadcast on the Hong Kong protest (`SC_GWINS_LIST2_50_20190701`) now has an exact-id 2,883-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 350 binds the distinct `20190701` title; same-day `20190701_2` was excluded. The Rumble detail page returned 403 and remains preserved as restricted.
 
