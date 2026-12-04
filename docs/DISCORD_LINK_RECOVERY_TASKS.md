@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **364**
+- Open tasks: **363**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **364 open; processing after legacy completion; 275 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **363 open; processing after legacy completion; 276 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-07-10 Hong Kong protest appeal video (`SC_GWINS_LIST2_50_20190710`) now has an exact-id 1,784-second Rumble embed playback locator and a reachable YouTube video embed. GWINS page 358 binds both URLs, and YouTube oEmbed independently matched the Chinese title. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-07-09 Hong Kong extradition-law video (`SC_GWINS_LIST2_50_20190709`) now has an exact-id 888-second Rumble embed playback locator and a reachable YouTube video embed. GWINS page 357 binds both URLs, and YouTube oEmbed independently matched the Chinese title. The Rumble detail page returned 403 and remains preserved as restricted.
 
