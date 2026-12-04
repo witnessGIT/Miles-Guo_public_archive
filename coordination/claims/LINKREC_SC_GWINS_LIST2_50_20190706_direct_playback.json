@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-03T14:59:20Z",
   "base_commit": "eef0163416f21a14d0502fd99c890df171a8ebc7",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_50_20190706",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2019-07-06 Miles and Dennis Peng Taiwan live video playback locator."
+  "scope": "Verify exact 2019-07-06 Miles and Dennis Peng Taiwan live video playback locator.",
+  "completed_at": "2026-12-04T00:20:28Z",
+  "result_commit": "f5d49eaff"
 }
