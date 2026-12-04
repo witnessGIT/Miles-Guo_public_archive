@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **366**
+- Open tasks: **365**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **366 open; processing after legacy completion; 273 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **365 open; processing after legacy completion; 274 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-07-08 double-agent-claim video (`SC_GWINS_LIST2_50_20190708`) now has an exact-id 2,005-second Rumble embed playback locator and a reachable YouTube video embed. GWINS page 356 binds both URLs, and YouTube oEmbed independently matched the Chinese title. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-07-06 Guo/Dennis Peng Taiwan live (`SC_GWINS_LIST2_50_20190706`) now has an exact-id 8,231-second Rumble embed playback locator and a reachable Odysee video embed. GWINS page 353 binds the title and both outbound URLs. The Rumble detail page entered a 307 redirect loop and remains preserved as restricted.
 
