@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **359**
+- Open tasks: **358**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **359 open; processing after legacy completion; 280 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **358 open; processing after legacy completion; 281 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-10-30 blockchain special program first part (`SC_GWINS_LIST2_47_20191030`) now has an exact-id 9,635-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 438 and existing LIVE_20191030_001 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-10-29 third Joe Zhuang B2-table video (`SC_GWINS_LIST2_47_20191029_3`) now has an exact-id 808-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 22106 and existing LIVE_20191029_003 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
