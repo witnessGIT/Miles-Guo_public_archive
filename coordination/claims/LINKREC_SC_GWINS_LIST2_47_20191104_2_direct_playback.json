@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-07T06:58:06Z",
   "base_commit": "6562a100ea57988bb9a0f04b4f1022d956b2716b",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_47_20191104_2",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2019-11-04 Snow yogurt video playback locator."
+  "scope": "Verify exact 2019-11-04 Snow yogurt video playback locator.",
+  "completed_at": "2026-12-07T07:01:19Z",
+  "result_commit": "de7ac683a"
 }
