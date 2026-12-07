@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **354**
+- Open tasks: **353**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **354 open; processing after legacy completion; 285 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **353 open; processing after legacy completion; 286 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-11-05 first short video (`SC_GWINS_LIST2_47_20191105_1`) now has an exact-id 15-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 22110 and existing LIVE_20191105_001 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-11-04 Snow yogurt video (`SC_GWINS_LIST2_47_20191104_2`) now has an exact-id 45-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 22109 and existing LIVE_20191104_002 source records bind those identities; the unsuffixed same-day recording remains distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
