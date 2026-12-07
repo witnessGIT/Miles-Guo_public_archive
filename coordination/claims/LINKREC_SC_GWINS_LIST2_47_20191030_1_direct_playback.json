@@ -1,0 +1,15 @@
+{
+  "task_id": "LINKREC_SC_GWINS_LIST2_47_20191030_1_direct_playback",
+  "agent_id": "codex-discord-link-recovery-00-2",
+  "claimed_at": "2026-12-07T01:04:06Z",
+  "base_commit": "afb6f23ed5de4e8b909fa7dba82d5cdbbbd19922",
+  "status": "claimed",
+  "workflow_mode": "discord-direct-playback-recovery-v1",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "stage": "direct_playback_source_recovery",
+  "record_id": "SC_GWINS_LIST2_47_20191030_1",
+  "queue_phase": "deferred_after_legacy",
+  "static_claim_lease_hours": 24,
+  "scope": "Verify exact 2019-10-30 blockchain special program second-part playback locator."
+}
