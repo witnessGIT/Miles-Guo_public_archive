@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **353**
+- Open tasks: **352**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **353 open; processing after legacy completion; 286 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **352 open; processing after legacy completion; 287 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-11-06 third livestream upper part (`SC_GWINS_LIST2_47_20191106_3`) now has an exact-id 3,697-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 445 and existing LIVE_20191106_003 source records bind those identities; other same-day recordings and parts remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-11-05 first short video (`SC_GWINS_LIST2_47_20191105_1`) now has an exact-id 15-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 22110 and existing LIVE_20191105_001 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
