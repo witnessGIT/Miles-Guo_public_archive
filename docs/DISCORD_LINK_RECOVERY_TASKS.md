@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **351**
+- Open tasks: **350**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **351 open; processing after legacy completion; 288 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **350 open; processing after legacy completion; 289 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-01-02 life and Wuhan SARS video (`SC_GWINS_LIST2_44_20200102`) now has an exact-id 9,281-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 1077 binds both, while candidate review retains it as VIDEO_20200102_001 rather than an original canonical LIVE. The Rumble detail page returned 403 and remains restricted.
 
 The 2019-11-07 Hong Kong withdrawal video (`SC_GWINS_LIST2_47_20191107`) now has an exact-id 3,256-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 448 and existing LIVE_20191107_001 source records bind those identities. An unscoped Odysee embed resolved to a different same-day Daily English video and was rejected; the Rumble detail page returned 403 and remains restricted.
 
