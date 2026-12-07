@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **352**
+- Open tasks: **351**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **352 open; processing after legacy completion; 287 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **351 open; processing after legacy completion; 288 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-11-07 Hong Kong withdrawal video (`SC_GWINS_LIST2_47_20191107`) now has an exact-id 3,256-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 448 and existing LIVE_20191107_001 source records bind those identities. An unscoped Odysee embed resolved to a different same-day Daily English video and was rejected; the Rumble detail page returned 403 and remains restricted.
 
 The 2019-11-06 third livestream upper part (`SC_GWINS_LIST2_47_20191106_3`) now has an exact-id 3,697-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 445 and existing LIVE_20191106_003 source records bind those identities; other same-day recordings and parts remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
