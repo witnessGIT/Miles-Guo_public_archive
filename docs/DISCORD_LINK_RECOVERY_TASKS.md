@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **356**
+- Open tasks: **355**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **356 open; processing after legacy completion; 283 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **355 open; processing after legacy completion; 284 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2019-11-03 second livestream blockchain video (`SC_GWINS_LIST2_47_20191103_2`) now has an exact-id 1,115-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 441 and existing LIVE_20191103_002 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
 The 2019-10-30 chef lunch video (`SC_GWINS_LIST2_47_20191030_2`) now has an exact-id 84-second Rumble embed playback locator and an Odysee alternate embed. GWINS page 22107 and existing LIVE_20191030_003 source records bind those identities; other same-day recordings remain distinct. The Rumble detail page returned 403 and remains preserved as restricted.
 
