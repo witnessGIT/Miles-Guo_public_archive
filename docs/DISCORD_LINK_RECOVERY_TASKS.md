@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **350**
+- Open tasks: **349**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **350 open; processing after legacy completion; 289 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **349 open; processing after legacy completion; 290 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-01-03 military-drill and Soleimani video (`SC_GWINS_LIST2_44_20200103`) now has an exact-id 1,809-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 1189 binds both, while candidate review retains it as VIDEO_20200103_001 rather than an original canonical LIVE. The Rumble detail page returned 403 and remains restricted.
 
 The 2020-01-02 life and Wuhan SARS video (`SC_GWINS_LIST2_44_20200102`) now has an exact-id 9,281-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 1077 binds both, while candidate review retains it as VIDEO_20200102_001 rather than an original canonical LIVE. The Rumble detail page returned 403 and remains restricted.
 
