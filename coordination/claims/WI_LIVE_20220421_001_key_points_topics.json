@@ -3,7 +3,7 @@
   "agent_id": "github-actions-cloud-key-points-47733281932",
   "claimed_at": "2026-12-07T02:08:58.942166+00:00",
   "base_commit": "7f3b4ceaa2902a1370cbbd106bb84a51742af63d",
-  "status": "in_progress",
+  "status": "released",
   "workflow_mode": "continuous-worker-v2",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -22,5 +22,7 @@
   ],
   "scope": "Create evidence-grounded neutral key points and controlled topic assignments.",
   "reclaimed_expired_claim": true,
-  "static_claim_lease_hours": 24
+  "static_claim_lease_hours": 24,
+  "released_at": "2026-12-07T04:00:56.959302+00:00",
+  "release_reason": "Cloud key-point run 47733281932 published validated outputs"
 }
