@@ -1,9 +1,9 @@
 {
   "task_id": "WI_LIVE_20220517_001_key_points_topics",
-  "agent_id": "github-actions-cloud-key-points-43364180163",
-  "claimed_at": "2026-11-13T07:27:10.430833+00:00",
-  "base_commit": "005f125e5da9b9ba811f850ab06a55960908f731",
-  "status": "released",
+  "agent_id": "github-actions-cloud-key-points-47795495008",
+  "claimed_at": "2026-12-07T10:01:24.751252+00:00",
+  "base_commit": "1fad8e6bbfdaa5bcadee2a408c182c3885614318",
+  "status": "in_progress",
   "workflow_mode": "continuous-worker-v2",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -21,8 +21,6 @@
     "WI_LIVE_20220517_001_segment_split"
   ],
   "scope": "Create evidence-grounded neutral key points and controlled topic assignments.",
-  "reclaimed_expired_claim": false,
-  "static_claim_lease_hours": 24,
-  "released_at": "2026-11-13T08:15:02.601560+00:00",
-  "release_reason": "Cloud key-point inference timed out after 2700 seconds; retained for retry"
+  "reclaimed_expired_claim": true,
+  "static_claim_lease_hours": 24
 }
