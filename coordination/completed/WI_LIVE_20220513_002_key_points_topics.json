@@ -1,0 +1,19 @@
+{
+  "task_id": "WI_LIVE_20220513_002_key_points_topics",
+  "agent_id": "github-actions-cloud-key-points-47860854373",
+  "completed_at": "2026-12-07T17:42:51.201959+00:00",
+  "result_commit": "11be6a3a1383a39c5eac6b1d5dc67af0bce0f86d",
+  "outputs": [
+    "data/current/live_segments/asr_live_20220513_002.jsonl",
+    "data/current/segment_key_points/machine_live_20220513_002.jsonl",
+    "data/current/segment_topics/machine_live_20220513_002.jsonl",
+    "data/current/topics/controlled_taxonomy_v1.jsonl"
+  ],
+  "validation": "Evidence-quote-grounded variable-count key points; controlled topics; build_db/validate_db/full tests OK; machine status",
+  "workflow_mode": "continuous-worker-v2",
+  "claim_protocol": "claim-protocol-v2",
+  "entry_mode": "work",
+  "continue_after_finish": true,
+  "finish_prerequisites_revalidated": true,
+  "notes": "Task completed only after re-checking the latest repository dependency contract. Under continuous-worker-v2, refresh repository state and claim the next eligible task unless a documented stop condition applies."
+}
