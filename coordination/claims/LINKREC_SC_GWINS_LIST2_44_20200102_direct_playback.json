@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-07T14:56:14Z",
   "base_commit": "8e7418c17d7b1f1601b5b6ba3da0e68041d3f4ef",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,7 @@
   "record_id": "SC_GWINS_LIST2_44_20200102",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2020-01-02 life and Wuhan SARS video playback locator."
+  "scope": "Verify exact 2020-01-02 life and Wuhan SARS video playback locator.",
+  "completed_at": "2026-12-07T14:59:46Z",
+  "result_commit": "686052400"
 }
