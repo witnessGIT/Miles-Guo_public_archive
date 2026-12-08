@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **337**
+- Open tasks: **336**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **337 open; processing after legacy completion; 302 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **336 open; processing after legacy completion; 303 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-10-02 GETTR well-wishing video (`SC_GWINS_LIST2_34_20201002`) now has an exact-id 528-second Rumble embed playback locator and an independently playable YouTube alternate link. GWINS page 18634 binds both; YouTube oEmbed and watch-player metadata match the title and duration. The Rumble detail page returned 403 and remains restricted.
 
 The 2020-10-01 second GTV Xiangcaoshan call (`SC_GWINS_LIST2_34_20201001_2`) now has an exact-id 1,772-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 23725 binds both; the same-day unsuffixed call remains distinct. The Rumble detail page returned 403 and remains restricted.
 
