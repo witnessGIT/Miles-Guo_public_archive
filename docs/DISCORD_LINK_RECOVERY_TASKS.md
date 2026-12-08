@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **338**
+- Open tasks: **337**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **338 open; processing after legacy completion; 301 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **337 open; processing after legacy completion; 302 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-10-01 second GTV Xiangcaoshan call (`SC_GWINS_LIST2_34_20201001_2`) now has an exact-id 1,772-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 23725 binds both; the same-day unsuffixed call remains distinct. The Rumble detail page returned 403 and remains restricted.
 
 The 2020-10-01 Xiangcaoshan Farm rally call (`SC_GWINS_LIST2_34_20201001`) now has an exact-id 2,546-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 18651 binds both; the same-day `20201001_2` GTV call remains distinct. The Rumble detail page returned 403 and remains restricted.
 
