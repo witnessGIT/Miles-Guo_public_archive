@@ -1,9 +1,9 @@
 {
   "task_id": "WI_LIVE_20221013_001_key_points_topics",
-  "agent_id": "codex-local-asr-agent50-20261026",
-  "claimed_at": "2026-10-26T03:34:00+00:00",
-  "base_commit": "1385451b6",
-  "status": "released",
+  "agent_id": "github-actions-cloud-key-points-48055180871",
+  "claimed_at": "2026-12-08T12:40:40.206747+00:00",
+  "base_commit": "c1e76f9f7a4148e826bde670c708e084f80d2e36",
+  "status": "in_progress",
   "workflow_mode": "continuous-worker-v2",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -21,8 +21,6 @@
     "WI_LIVE_20221013_001_segment_split"
   ],
   "scope": "Create evidence-grounded neutral key points and controlled topic assignments.",
-  "reclaimed_expired_claim": false,
-  "static_claim_lease_hours": 24,
-  "released_at": "2026-10-26T03:36:00+00:00",
-  "release_reason": "Local Qwen output failed quality gate: only 4/7 natural segments enriched, with three parse errors and forced retry; the omitted segments contain major economic, geopolitical, and media themes. Several generated interpretations/topics were unsupported or materially misclassified (including treating a personal-name utterance as a payment system and assigning the Russia/RMB segment to law/justice). Generated key-point/topic files discarded; deterministic natural segments restored. Transcript, cue, and segment stages remain completed; key-point stage deferred to tail."
+  "reclaimed_expired_claim": true,
+  "static_claim_lease_hours": 24
 }
