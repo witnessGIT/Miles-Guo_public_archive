@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **342**
+- Open tasks: **341**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **342 open; processing after legacy completion; 297 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **341 open; processing after legacy completion; 298 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-09-25 GETTR video (`SC_GWINS_LIST2_34_20200925`) now has an exact-id 566-second Rumble embed playback locator. GWINS page 17681 binds the source identity. Its YouTube outbound link has oEmbed HTTP 404 and remains playability-unverified; the Rumble detail page returned 403 and remains restricted.
 
 The 2020-09-24 third GETTR video (`SC_GWINS_LIST2_34_20200924_3`) now has an exact-id 97-second Rumble embed playback locator. GWINS page 17680 binds the cat and presidential-election recording; the same-day first and second livestreams remain distinct. Its YouTube outbound link has oEmbed HTTP 404 and remains playability-unverified; the Rumble detail page returned 403 and remains restricted.
 
