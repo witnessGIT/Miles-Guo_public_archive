@@ -3,7 +3,7 @@
   "agent_id": "codex-discord-link-recovery-00-2",
   "claimed_at": "2026-12-08T13:01:51Z",
   "base_commit": "4d855a24be4a5780dfc022ff2b4d8c25dd5ecd42",
-  "status": "claimed",
+  "status": "completed",
   "workflow_mode": "discord-direct-playback-recovery-v1",
   "claim_protocol": "claim-protocol-v2",
   "entry_mode": "work",
@@ -11,5 +11,8 @@
   "record_id": "SC_GWINS_LIST2_34_20200928",
   "queue_phase": "deferred_after_legacy",
   "static_claim_lease_hours": 24,
-  "scope": "Verify exact 2020-09-28 GETTR cathedral video playback locator."
+  "scope": "Verify exact 2020-09-28 GETTR cathedral video playback locator.",
+  "completed_at": "2026-12-08T13:05:04Z",
+  "result_commit": "b6ff7cdc6",
+  "outcome": "recovered"
 }
