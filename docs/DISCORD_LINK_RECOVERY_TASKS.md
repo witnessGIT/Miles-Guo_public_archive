@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **340**
+- Open tasks: **339**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **340 open; processing after legacy completion; 299 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **339 open; processing after legacy completion; 300 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-09-28 GETTR cathedral-prayer video (`SC_GWINS_LIST2_34_20200928`) now has an exact-id 96-second Rumble embed playback locator. GWINS page 17759 binds the source identity. Its YouTube outbound link has oEmbed HTTP 404 and remains playability-unverified; the Rumble detail page returned 403 and remains restricted.
 
 The 2020-09-26 second I Am Hero video (`SC_GWINS_LIST2_34_20200926_2`) now has an exact-id 7,326-second Rumble embed playback locator and a channel-scoped Odysee alternate embed. GWINS page 17709 binds both; the same-day first livestream remains distinct. The Rumble detail page returned 403 and remains restricted.
 
