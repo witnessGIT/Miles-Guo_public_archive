@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **329**
+- Open tasks: **328**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **329 open; processing after legacy completion; 310 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **328 open; processing after legacy completion; 311 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-10-14 Hunter Biden photo warning short (`SC_GWINS_LIST2_34_20201014`) now has an exact-id 35-second Rumble embed playback locator. GWINS page 20589 binds the source identity and short transcript. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
 The second 2020-10-12 GETTR video (`SC_GWINS_LIST2_34_20201012_2`) now has an exact-id 578-second Rumble embed playback locator. Discord XLSX row 0058 and GWINS page 20588 bind this record separately from the same-day song rehearsal. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
