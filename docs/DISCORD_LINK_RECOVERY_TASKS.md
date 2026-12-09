@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **332**
+- Open tasks: **331**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **332 open; processing after legacy completion; 307 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **331 open; processing after legacy completion; 308 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The 2020-10-09 GETTR legal-system video (`SC_GWINS_LIST2_34_20201009`) now has an exact-id 490-second Rumble embed playback locator. GWINS page 19592 binds the source identity. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
 The 2020-10-08 GETTR joint-action video (`SC_GWINS_LIST2_34_20201008`) now has an exact-id 143-second Rumble embed playback locator. GWINS page 19591 binds the source identity. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
