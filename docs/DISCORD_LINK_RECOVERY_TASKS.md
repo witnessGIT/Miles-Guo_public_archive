@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **324**
+- Open tasks: **323**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **324 open; processing after legacy completion; 315 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **323 open; processing after legacy completion; 316 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The second 2020-11-09 short video (`SC_GWINS_LIST2_34_20201109_2`) now has exact 24-second Rumble and YouTube embeds. GWINS page 22267 binds both to the Trump-election topic; the separate same-day canonical livestream remains distinct. The Rumble detail page returned 403 and remains restricted.
 
 The fourth 2020-11-08 Arizona GETTR update (`SC_GWINS_LIST2_34_20201108_4`) now has exact 40-second Rumble and YouTube embeds. GWINS page 20819 binds both to the Arizona topic. YouTube numbers this recording `之3`; its exact linked ID, title and duration separate it from the GWINS `_3` election video. The Rumble detail page returned 403 and remains restricted.
 
