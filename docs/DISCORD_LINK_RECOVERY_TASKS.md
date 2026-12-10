@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **320**
+- Open tasks: **319**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **320 open; processing after legacy completion; 319 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **319 open; processing after legacy completion; 320 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The fifth 2020-11-10 room-setup short (`SC_GWINS_LIST2_34_20201110_5`) now has an exact-id 30-second Rumble embed. GWINS page 22266 binds the identity, distinct from the other same-day shorts. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
 The fourth 2020-11-10 farm-admission short (`SC_GWINS_LIST2_34_20201110_4`) now has a 60-second Rumble embed and a 61-second playable YouTube alternate. GWINS page 22265 binds both to the exact title, distinct from the same-day Pfizer and meeting videos. The Rumble detail page returned 403 and remains restricted.
 
