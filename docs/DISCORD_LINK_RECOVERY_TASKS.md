@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **321**
+- Open tasks: **320**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **321 open; processing after legacy completion; 318 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **320 open; processing after legacy completion; 319 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The fourth 2020-11-10 farm-admission short (`SC_GWINS_LIST2_34_20201110_4`) now has a 60-second Rumble embed and a 61-second playable YouTube alternate. GWINS page 22265 binds both to the exact title, distinct from the same-day Pfizer and meeting videos. The Rumble detail page returned 403 and remains restricted.
 
 The third 2020-11-10 meeting update (`SC_GWINS_LIST2_34_20201110_3`) now has a 33-second Rumble embed and a 34-second playable YouTube alternate. GWINS page 22264 binds both to the exact title, distinct from the same-day Pfizer-vaccine `_2` video. The Rumble detail page returned 403 and remains restricted.
 
