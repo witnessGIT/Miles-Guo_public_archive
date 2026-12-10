@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **322**
+- Open tasks: **321**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **322 open; processing after legacy completion; 317 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **321 open; processing after legacy completion; 318 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The third 2020-11-10 meeting update (`SC_GWINS_LIST2_34_20201110_3`) now has a 33-second Rumble embed and a 34-second playable YouTube alternate. GWINS page 22264 binds both to the exact title, distinct from the same-day Pfizer-vaccine `_2` video. The Rumble detail page returned 403 and remains restricted.
 
 The second 2020-11-10 Pfizer-vaccine GETTR video (`SC_GWINS_LIST2_34_20201110_2`) now has an exact-id 68-second Rumble embed. Discord XLSX row 0106 and GWINS page 20905 bind the identity. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
