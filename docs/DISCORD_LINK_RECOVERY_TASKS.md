@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **311**
+- Open tasks: **310**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **311 open; processing after legacy completion; 328 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **310 open; processing after legacy completion; 329 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The second 2020-12-24 Christmas Eve greeting (`SC_GWINS_LIST2_31_20201224_2`) now has an exact-title 559-second playable YouTube embed. GWINS page 22329 binds it to the announcement of the December 25 livestream, distinct from the first same-day greeting. The matching Rumble detail and embed returned 403 and remain restricted.
 
 The first 2020-12-24 Christmas Eve update (`SC_GWINS_LIST2_31_20201224_1`) now has an exact-title 425-second playable YouTube embed. GWINS page 22328 binds the first same-day recording. Rumble oEmbed identified a matching 424-second recording, but its detail and embed returned 403 and remain restricted.
 
