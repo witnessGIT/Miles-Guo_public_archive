@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **310**
+- Open tasks: **309**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **310 open; processing after legacy completion; 329 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **309 open; processing after legacy completion; 329 recovered and 1 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The second 2020-12-25 recording (`SC_GWINS_LIST2_31_20201225_2`) is a Discord audio Q&A, separate from the same-day Christmas livestream. GWINS page 22384 is reachable but its video-link field is blank and no exact playable source was verified in the indexed Discord/MEGA evidence or public platform searches. The direct playback URL stays empty and the task is unresolved; this does not establish that the media is missing.
 
 The second 2020-12-24 Christmas Eve greeting (`SC_GWINS_LIST2_31_20201224_2`) now has an exact-title 559-second playable YouTube embed. GWINS page 22329 binds it to the announcement of the December 25 livestream, distinct from the first same-day greeting. The matching Rumble detail and embed returned 403 and remain restricted.
 
