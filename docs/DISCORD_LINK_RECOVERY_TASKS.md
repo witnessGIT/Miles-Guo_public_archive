@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **312**
+- Open tasks: **311**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **312 open; processing after legacy completion; 327 recovered in the current deferred phase**
+- VIDEO/source-candidate tasks: **311 open; processing after legacy completion; 328 recovered in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The first 2020-12-24 Christmas Eve update (`SC_GWINS_LIST2_31_20201224_1`) now has an exact-title 425-second playable YouTube embed. GWINS page 22328 binds the first same-day recording. Rumble oEmbed identified a matching 424-second recording, but its detail and embed returned 403 and remain restricted.
 
 The 2020-12-05 GETTR virus-warning update (`SC_GWINS_LIST2_33_20201205_1`) now has an exact-id 224-second Rumble embed. GWINS page 21568 binds the December 5 warning title. Its historical YouTube link returned a player error; the Rumble detail page returned 403 and remains restricted.
 
