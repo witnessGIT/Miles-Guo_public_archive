@@ -5,11 +5,13 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **304**
+- Open tasks: **303**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **304 open; processing after legacy completion; 333 recovered and 2 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **303 open; processing after legacy completion; 334 recovered and 2 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
+
+The second 2021-01-16 GETTR recording (`SC_GWINS_LIST2_30_20210116_2`) now has an exact-id 437-second playable YouTube embed linked from GWINS page 22430. The first same-day `20210116_1` post remains distinct. The matching Rumble detail and embed returned 403 and remain restricted.
 
 The first 2021-01-16 GETTR recording (`SC_GWINS_LIST2_30_20210116_1`) now has an exact-id 596-second playable YouTube embed linked from GWINS page 22429. The second same-day `20210116_2` post remains distinct. The matching Rumble detail and embed returned 403 and remain restricted.
 
