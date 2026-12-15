@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **292 open; processing after legacy completion; 345 recovered and 2 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **291 open; processing after legacy completion; 346 recovered and 2 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -28,6 +28,8 @@ The second 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_2`) now has a
 The third 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_3`) now has an exact-id 428-second playable YouTube embed linked from GWINS page 22442. Its Pompeo and victory title distinguishes it from five other same-day posts. The matching Rumble oEmbed identified a 427-second recording, but its detail and embed returned 403 and remain restricted.
 
 The fourth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_4`) now has an exact-id 12-second playable YouTube embed linked from GWINS page 23774. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 12-second recording, but its detail and embed returned 403 and remain restricted.
+
+The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an exact-id 11-second playable YouTube embed linked from GWINS page 23775. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 10-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-18 GETTR recording (`SC_GWINS_LIST2_30_20210118_2`) now has an exact-id 122-second playable YouTube embed linked from GWINS page 23772. The other six same-day posts remain distinct. The matching Rumble detail and embed returned 403 and remain restricted.
 
