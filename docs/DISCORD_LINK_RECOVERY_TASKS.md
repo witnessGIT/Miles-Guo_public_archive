@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **296 open; processing after legacy completion; 341 recovered and 2 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **295 open; processing after legacy completion; 342 recovered and 2 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -20,6 +20,8 @@ The fifth 2021-01-18 GETTR recording (`SC_GWINS_LIST2_30_20210118_5`) now has an
 The sixth 2021-01-18 GETTR recording (`SC_GWINS_LIST2_30_20210118_6`) now has an exact-id 9-second playable YouTube embed linked from GWINS page 23779. The original short post was kept distinct from the other six same-day posts. The matching Rumble oEmbed identified an 8-second recording, but its detail and embed returned 403 and remain restricted.
 
 The seventh 2021-01-18 GETTR recording (`SC_GWINS_LIST2_30_20210118_7`) now has an exact-id 12-second playable YouTube embed linked from GWINS page 23780. The original short post was kept distinct from the other six same-day posts. The matching Rumble oEmbed identified an 11-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_1`) now has an exact-id 597-second playable YouTube embed linked from GWINS page 22440. Its distinctive trade-deficit title and full text distinguish it from five other same-day posts. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-18 GETTR recording (`SC_GWINS_LIST2_30_20210118_2`) now has an exact-id 122-second playable YouTube embed linked from GWINS page 23772. The other six same-day posts remain distinct. The matching Rumble detail and embed returned 403 and remain restricted.
 
