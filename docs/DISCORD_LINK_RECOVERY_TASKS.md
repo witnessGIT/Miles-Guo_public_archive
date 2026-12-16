@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **287 open; processing after legacy completion; 350 recovered and 2 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **286 open; processing after legacy completion; 351 recovered and 2 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,8 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-01-26 GETTR post (`SC_GWINS_LIST2_30_20210126_2`) now has an exact-id 39-second playable YouTube embed linked from GWINS page 22471. The post apologizes for removing an earlier morning livestream; its video is a separate short message and does not recover that removed live. The matching Rumble oEmbed identified a 38-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-23 GETTR recording (`SC_GWINS_LIST2_30_20210123_2`) now has an exact-id 189-second playable YouTube embed linked from GWINS page 22459. Its insurance, finance, defense and CCP-virus-impact topic identifies the specific post. The matching Rumble oEmbed identified a 189-second recording, but its detail and embed returned 403 and remain restricted.
 
