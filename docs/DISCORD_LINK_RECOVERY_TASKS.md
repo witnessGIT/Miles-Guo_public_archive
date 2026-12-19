@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **258 open; processing after legacy completion; 378 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **257 open; processing after legacy completion; 379 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,8 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-02-13 Athena and translation group gathering recording (`SC_GWINS_LIST2_29_20210213_2`) now has an exact-id 13483-second playable Odysee embed linked from GWINS page 22539. Its Athena and secret translation group New Year gathering with Miles Guo prize drawing discussion distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 13483-second recording, but its detail and embed returned 403 and remain restricted.
 
 The first 2021-02-13 Sakura group celebration recording (`SC_GWINS_LIST2_29_20210213_1`) now has an exact-id 16134-second playable Odysee embed linked from GWINS page 22544. Its Sakura group New Year celebration with Miles Guo call-in discussion distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 16134-second recording, but its detail and embed returned 403 and remain restricted.
 
