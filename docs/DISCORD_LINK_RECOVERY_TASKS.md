@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **248 open; processing after legacy completion; 388 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **247 open; processing after legacy completion; 389 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,8 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-02-24 GETTR recording (`SC_GWINS_LIST2_28_20210224_2`) now has an exact-id 479-second playable YouTube embed linked from GWINS page 22584. Its follow-up to morning livestream and meeting commentary distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 478-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-02-23 GETTR recording (`SC_GWINS_LIST2_28_20210223_2`) now has an exact-id 198-second playable YouTube embed linked from GWINS page 22581. Its G-Coin questions and Jiangshan belongs to the people speech commentary distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 198-second recording, but its detail and embed returned 403 and remain restricted.
 
