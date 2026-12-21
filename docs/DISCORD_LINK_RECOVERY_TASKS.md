@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **237 open; processing after legacy completion; 399 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **236 open; processing after legacy completion; 400 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,8 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-03-03 GETTR recording (`SC_GWINS_LIST2_28_20210303_2`) now has an exact-id 149-second playable YouTube embed linked from GWINS page 22614. Its meeting-break discussion of masks and anti-CCP efforts distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 148-second recording, but its detail and embed returned 403 and remain restricted.
 
 The third 2021-03-02 GETTR recording (`SC_GWINS_LIST2_28_20210302_3`) now has an exact-id 61-second playable YouTube embed linked from GWINS page 22610. Its meetings and a possible evening livestream distinguishes it from other same-day videos. The matching Rumble oEmbed identified a 61-second recording, but its detail and embed returned 403 and remain restricted.
 
