@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **221 open; processing after legacy completion; 415 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **220 open; processing after legacy completion; 416 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,8 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-03-13 GETTR recording (`SC_GWINS_LIST2_27_20210313_2`) now has an exact-id 571-second playable YouTube embed linked from GWINS page 22664. The page identifies it as part two and discusses farmer loans and farm shares. The matching Rumble oEmbed has a part-two title and 570-second duration, but its detail and embed returned 403 and remain restricted. GWINS also listed that Rumble link on its part-one page; the part-two identity here resolves that cross-link error.
 
 The first 2021-03-13 GETTR recording (`SC_GWINS_LIST2_27_20210313_1`) now has an exact-id 550-second playable YouTube embed linked from GWINS page 22663. Its discussion of two white papers part one distinguishes it from other same-day videos. GWINS also links a Rumble item labeled part two and lasting 570 seconds; the same link appears on the part-two page, so it was excluded from this part-one task. Its detail and embed returned 403.
 
