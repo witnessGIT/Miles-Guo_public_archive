@@ -7,7 +7,7 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 - Open tasks: **300**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **203 open; processing after legacy completion; 433 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **200 open; processing after legacy completion; 436 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The third 2021-03-18 GETTR recording (`SC_GWINS_LIST2_27_20210318_3`) now has exact-part 587-second YouTube and Rumble embeds linked from GWINS page 22693. Its Alaska-diplomacy discussion is distinct from the preceding same-day parts. The Rumble detail page self-redirected, while its exact-title embed returned 200.
+
+The first 2021-03-19 GETTR recording (`SC_GWINS_LIST2_27_20210319_1`) now has an exact-part 598-second YouTube and 597-second Rumble embed linked from GWINS page 22694. Its Alaska talks, ethnicity and family topics distinguish it from the later same-day payment note. The Rumble detail page self-redirected, while its embed returned 200.
+
+The second 2021-03-19 GETTR recording (`SC_GWINS_LIST2_27_20210319_2`) now has an exact-part 175-second YouTube and 174-second Rumble embed linked from GWINS page 22697. Its payment and bank-information message is separate from the earlier same-day discussion. The Rumble detail page self-redirected, while its embed returned 200.
 
 The second 2021-03-18 GETTR recording (`SC_GWINS_LIST2_27_20210318_2`) now has exact-id 586-second YouTube and Rumble embeds linked from GWINS page 22692. Its text identifies a silent passage in the preceding livestream and presents this follow-up with G-Fashion and other topics. The Rumble detail page self-redirected and timed out; its exact-title embed returned 200.
 
