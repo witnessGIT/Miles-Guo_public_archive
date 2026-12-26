@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **194**
+- Open tasks: **191**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **194 open; processing after legacy completion; 442 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **191 open; processing after legacy completion; 445 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-03-23 GETTR recording (`SC_GWINS_LIST2_27_20210323_1`) now has exact-part 597-second YouTube and 596-second Rumble embeds linked from GWINS page 22713. Its thanks to farm volunteers for GTV broadcasts distinguish it from later same-day parts. The Rumble detail page self-redirected, while its exact-title embed returned 200.
+
+The second 2021-03-23 GETTR recording (`SC_GWINS_LIST2_27_20210323_2`) now has exact-part 492-second YouTube and 491-second Rumble embeds linked from GWINS page 22714. Its warning about impostor supporters and scams distinguishes it from other same-day posts. The Rumble detail page self-redirected, while its embed returned 200.
+
+The third 2021-03-23 GETTR recording (`SC_GWINS_LIST2_27_20210323_3`) now has exact-part 147-second YouTube and 146-second Rumble embeds linked from GWINS page 22715. Its discussion of volunteer-time certification and compensation review distinguishes it from other same-day posts. The page-linked platform detail URLs carry a `3mp4` filename suffix, while both oEmbeds identify the third part. The Rumble detail page self-redirected, while its embed returned 200.
 
 The third 2021-03-21 GETTR recording (`SC_GWINS_LIST2_27_20210321_3`) now has exact-part 548-second YouTube and 547-second Rumble embeds linked from GWINS page 22704. Its response to messages received after the preceding post and discussion of engineer incentives distinguish it from the other same-day parts. The Rumble detail page self-redirected, while its exact-title embed returned 200.
 
