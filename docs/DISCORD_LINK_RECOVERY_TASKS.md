@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **182**
+- Open tasks: **179**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **182 open; processing after legacy completion; 454 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **179 open; processing after legacy completion; 457 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The third 2021-03-29 GETTR recording (`SC_GWINS_LIST2_26_20210329_3`) now has exact-part 258-second YouTube and 257-second Rumble embeds linked from GWINS page 22739. Its opening explicitly follows the prior post and discusses possible G-Coin and GTV allocation changes, distinguishing this part from the earlier same-day recordings. The Rumble detail page self-redirected, while its exact-title embed returned 200.
+
+The first 2021-03-31 GETTR recording (`SC_GWINS_LIST2_26_20210331_1`) now has exact-part 585-second YouTube and Rumble embeds linked from GWINS page 22743. The page title identifies the discussion of a third report by Yan. The Rumble detail page self-redirected, while its embed returned 200.
+
+The first 2021-04-01 GETTR recording (`SC_GWINS_LIST2_26_20210401_1`) now has exact-part 597-second YouTube and Rumble embeds linked from GWINS page 22761. Its title discusses G-Coin investment eligibility and the Yan report, distinguishing it by date and part. The Rumble detail connection reset or timed out, while its exact-title embed returned 200.
 
 The first 2021-03-28 GETTR recording (`SC_GWINS_LIST2_26_20210328_1`) now has exact-part 598-second YouTube and 597-second Rumble embeds linked from GWINS page 22732. Its account of conversations with older party figures matches the page title and source part. The Rumble detail page self-redirected, while its exact-title embed returned 200.
 
