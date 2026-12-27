@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **179**
+- Open tasks: **176**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **179 open; processing after legacy completion; 457 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **176 open; processing after legacy completion; 460 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-04-02 GETTR recording (`SC_GWINS_LIST2_26_20210402_1`) now has a 578-second YouTube embed linked from GWINS page 22762. Its title identifies the GTV investment discussion. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected, so those links remain restricted.
+
+The first 2021-04-04 GETTR recording (`SC_GWINS_LIST2_26_20210404_1`) now has a 598-second YouTube embed linked from GWINS page 22767. Its title uses a Titanic metaphor for the world crisis, distinguishing it from the second same-day recording. The page’s Rumble href concatenates the same URL twice; the independently checked canonical candidate had exact-part oEmbed metadata, but its iframe returned 403, so both are retained as restricted evidence.
+
+The second 2021-04-04 GETTR recording (`SC_GWINS_LIST2_26_20210404_2`) now has a 568-second YouTube embed linked from GWINS page 22768. Its title covers GTV investor questions and Qingming reflection, distinct from the first part. Rumble oEmbed matched the part, but the iframe returned 403 and the detail page self-redirected, so those links remain restricted.
 
 The third 2021-03-29 GETTR recording (`SC_GWINS_LIST2_26_20210329_3`) now has exact-part 258-second YouTube and 257-second Rumble embeds linked from GWINS page 22739. Its opening explicitly follows the prior post and discusses possible G-Coin and GTV allocation changes, distinguishing this part from the earlier same-day recordings. The Rumble detail page self-redirected, while its exact-title embed returned 200.
 
