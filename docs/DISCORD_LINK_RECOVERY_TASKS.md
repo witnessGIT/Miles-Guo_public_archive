@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **188**
+- Open tasks: **185**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **188 open; processing after legacy completion; 448 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **185 open; processing after legacy completion; 451 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The third 2021-03-25 GETTR recording (`SC_GWINS_LIST2_27_20210325_3`) now has exact-part 591-second YouTube and Rumble embeds linked from GWINS page 22722. Its call for action rather than publicity distinguishes it from the earlier same-day parts. The Rumble detail page self-redirected, while its exact-title embed returned 200.
+
+The first 2021-03-26 GETTR recording (`SC_GWINS_LIST2_26_20210326_1`) now has exact-part 582-second YouTube and Rumble embeds linked from GWINS page 22726. Its discussion of predicted political and economic crises matches the page title and source part. The Rumble detail page self-redirected, while its embed returned 200.
+
+The second 2021-03-27 GETTR recording (`SC_GWINS_LIST2_26_20210327_2`) now has exact-part 27-second YouTube and 26-second Rumble embeds linked from GWINS page 22729. The short clip comparing childhood cooking conditions with a present fire remains distinct from other same-day material. The Rumble detail page self-redirected, while its embed returned 200.
 
 The second 2021-03-24 GETTR recording (`SC_GWINS_LIST2_27_20210324_2`) now has exact-part 259-second YouTube and 258-second Rumble embeds linked from GWINS page 22717. Its title concerns the exposé movement and a claimed response to the pandemic; it remains distinct from other March 24 posts. The Rumble detail page self-redirected, while its exact-title embed returned 200.
 
