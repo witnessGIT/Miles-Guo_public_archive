@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **146**
+- Open tasks: **143**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **146 open; processing after legacy completion; 490 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **143 open; processing after legacy completion; 493 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -35,6 +35,12 @@ The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
 
+The second 2021-04-30 GETTR recording (`SC_GWINS_LIST2_25_20210430_2`) now has a 242-second YouTube embed linked from GWINS page 22878. Its title calls for recognition of volunteers and supporters, distinguishing it from the other same-day parts. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
+
+The third 2021-04-30 GETTR recording (`SC_GWINS_LIST2_25_20210430_3`) now has a 572-second YouTube embed linked from GWINS page 22879. Its title addresses farm service and preparation for coming conflict, a distinct subject from part two. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
+The fourth 2021-04-30 GETTR recording (`SC_GWINS_LIST2_25_20210430_4`) now has a 376-second Odysee embed linked directly from GWINS page 22880. Its title concerns reflections after recording the song Horseback Heroes, a distinct subject from the farm messages. The Odysee watch page reports the exact part title and 376-second duration. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
 The second 2021-04-28 GETTR recording (`SC_GWINS_LIST2_25_20210428_2`) now has a 567-second YouTube embed linked from GWINS page 22875. The title explicitly identifies the second same-day segment and discusses global cooperation and timing, distinct from the prior Chloe Zhao discussion. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
 The first 2021-04-29 GETTR recording (`SC_GWINS_LIST2_25_20210429_1`) now has a 595-second YouTube embed linked from GWINS page 22876. Its title asks about fitness and dissemination of virus and Hong Kong crisis claims. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
@@ -55,7 +61,7 @@ The second 2021-04-25 GETTR recording (`SC_GWINS_LIST2_25_20210425_2`) now has a
 
 The first 2021-04-21 GETTR recording (`SC_GWINS_LIST2_25_20210421_1`) now has a 53-second YouTube embed linked from GWINS page 22845. Its title asks about fitness and dissemination of CCP virus and Hong Kong crisis claims. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
-The second 2021-04-21 GETTR recording (`SC_GWINS_LIST2_25_20210421_2`) now has a 595-second Odysee embed linked from the exact-title miles.md page. The Odysee watch page reports the exact part title and 595-second duration; GWINS page 22846 identifies the same part and topic but links only a restricted Rumble detail. This is distinct from the first same-day short clip. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+The second 2021-04-21 GETTR recording (`SC_GWINS_LIST2_25_20210421_2`) now has a 595-second Odysee embed linked from the exact-title miles.md page. The Odysee watch page reports the exact part title and 595-second duration; GWINS page 22846 also directly links the same Odysee video and a restricted Rumble detail. This is distinct from the first same-day short clip. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
 The first 2021-04-22 GETTR recording (`SC_GWINS_LIST2_25_20210422_1`) now has a 588-second YouTube embed linked from GWINS page 22853. Its title previews new claims. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
