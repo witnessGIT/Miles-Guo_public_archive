@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **158**
+- Open tasks: **155**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **158 open; processing after legacy completion; 478 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **155 open; processing after legacy completion; 481 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-04-21 GETTR recording (`SC_GWINS_LIST2_25_20210421_1`) now has a 53-second YouTube embed linked from GWINS page 22845. Its title asks about fitness and dissemination of CCP virus and Hong Kong crisis claims. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
+
+The second 2021-04-21 GETTR recording (`SC_GWINS_LIST2_25_20210421_2`) now has a 595-second Odysee embed linked from the exact-title miles.md page. The Odysee watch page reports the exact part title and 595-second duration; GWINS page 22846 identifies the same part and topic but links only a restricted Rumble detail. This is distinct from the first same-day short clip. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
+The first 2021-04-22 GETTR recording (`SC_GWINS_LIST2_25_20210422_1`) now has a 588-second YouTube embed linked from GWINS page 22853. Its title previews new claims. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
 The second 2021-04-19 GETTR recording (`SC_GWINS_LIST2_25_20210419_2`) now has a 106-second YouTube embed linked from GWINS page 22838. Its title describes a new supporter-led anti-CCP action. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
