@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **161**
+- Open tasks: **158**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **161 open; processing after legacy completion; 475 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **158 open; processing after legacy completion; 478 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-04-19 GETTR recording (`SC_GWINS_LIST2_25_20210419_2`) now has a 106-second YouTube embed linked from GWINS page 22838. Its title describes a new supporter-led anti-CCP action. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
+
+The first 2021-04-20 GETTR recording (`SC_GWINS_LIST2_25_20210420_1`) now has a 596-second YouTube embed linked from GWINS page 22843. Its title discusses US-China climate talks and CCP influence operations, distinguishing it from the second same-day part. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
+The second 2021-04-20 GETTR recording (`SC_GWINS_LIST2_25_20210420_2`) now has a 238-second YouTube embed linked from GWINS page 22844. Its title presents a new G-Fashion hat, a distinct subject from part one. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
 The second 2021-04-16 GETTR recording (`SC_GWINS_LIST2_26_20210416_2`) now has a 69-second YouTube embed linked from GWINS page 22829. It shows a short exercise demonstration and posture standards. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
