@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **152**
+- Open tasks: **149**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **152 open; processing after legacy completion; 484 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **149 open; processing after legacy completion; 487 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-04-26 GETTR recording (`SC_GWINS_LIST2_25_20210426_1`) now has a 589-second YouTube embed linked from GWINS page 22865. Its title discusses Chloe Zhao and parental upbringing. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
+
+The second 2021-04-27 GETTR recording (`SC_GWINS_LIST2_25_20210427_2`) now has a 143-second YouTube embed linked from GWINS page 22873. Its title describes feeding Snow a popsicle. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
+The first 2021-04-28 GETTR recording (`SC_GWINS_LIST2_25_20210428_1`) now has a 584-second YouTube embed linked from GWINS page 22874. Its title discusses Chloe Zhao’s Oscar and her family background. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
 The second 2021-04-22 GETTR recording (`SC_GWINS_LIST2_25_20210422_2`) now has a 74-second YouTube embed linked from GWINS page 22854. Its title is a short Snow clip, distinct from the first same-day claims recording. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
