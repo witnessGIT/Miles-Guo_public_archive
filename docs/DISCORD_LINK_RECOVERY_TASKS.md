@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **167**
+- Open tasks: **164**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **167 open; processing after legacy completion; 469 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **164 open; processing after legacy completion; 472 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The second 2021-04-13 GETTR recording (`SC_GWINS_LIST2_26_20210413_2`) now has a 591-second YouTube embed linked from GWINS page 22814. Its title discusses US and European anti-CCP action and G-series investment, distinguishing it from the other same-day parts. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
+
+The third 2021-04-13 GETTR recording (`SC_GWINS_LIST2_26_20210413_3`) now has a 586-second YouTube embed linked from GWINS page 22815. Its title discusses the New Federal State and Whistleblower Movement since 2019, a distinct subject from the prior parts. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
+
+The first 2021-04-16 GETTR recording (`SC_GWINS_LIST2_26_20210416_1`) now has a 588-second YouTube embed linked from GWINS page 22828. Its title discusses an economic bubble and a Wall Street trap. Rumble oEmbed matched the part, but its iframe returned 403 and its detail page self-redirected.
 
 The first 2021-04-12 GETTR recording (`SC_GWINS_LIST2_26_20210412_1`) now has a 595-second YouTube embed linked from GWINS page 22808. Its title discusses John Kerry’s visit and prewar economic and military history, distinguishing it from the second same-day part. Rumble oEmbed matched the exact part, but its iframe returned 403 and its detail page self-redirected.
 
