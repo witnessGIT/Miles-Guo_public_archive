@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **137**
+- Open tasks: **134**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **137 open; processing after legacy completion; 499 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **134 open; processing after legacy completion; 502 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -34,6 +34,12 @@ The fifth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_5`) now has an
 The sixth 2021-01-19 GETTR recording (`SC_GWINS_LIST2_30_20210119_6`) now has an exact-id 32-second playable YouTube embed linked from GWINS page 23776. The original short post was kept distinct from the other five same-day posts. The matching Rumble oEmbed identified a 31-second recording, but its detail and embed returned 403 and remain restricted.
 
 The second 2021-01-20 GETTR recording (`SC_GWINS_LIST2_30_20210120_2`) now has an exact-id 598-second playable YouTube embed linked from GWINS page 22447. Its setback and Lude-response title distinguishes it from the same-day `_1` live. The matching Rumble oEmbed identified a 597-second recording, but its detail and embed returned 403 and remain restricted.
+
+The first 2021-05-07 GETTR recording (`SC_GWINS_LIST2_25_20210507_1`) now has an exact-part YouTube embed linked from GWINS page 22909. Its title concerns restrictions on buying bitcoin and cryptocurrency. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 574 seconds, but its iframe returned 403 and its detail page timed out.
+
+The second 2021-05-07 GETTR recording (`SC_GWINS_LIST2_25_20210507_2`) now has an exact-part YouTube embed linked from GWINS page 22910. Its title explicitly identifies a second recording and discusses global cryptocurrency transactions and privacy. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 590 seconds, but its iframe returned 403 and its detail page self-redirected.
+
+The third 2021-05-07 GETTR recording (`SC_GWINS_LIST2_25_20210507_3`) now has an exact-part YouTube embed linked from GWINS page 22911. Its title addresses coerced cryptocurrency payment and DCEP, distinct from the prior posts. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 565 seconds, but its iframe returned 403 and its detail page self-redirected.
 
 The first 2021-05-03 GETTR recording (`SC_GWINS_LIST2_25_20210503_1`) now has an exact-part YouTube embed linked from GWINS page 22891. Its title concerns coming global pressure over virus accountability. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 577 seconds, but its iframe returned 403 and the detail page self-redirected.
 
