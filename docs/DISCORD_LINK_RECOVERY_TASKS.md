@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **92**
+- Open tasks: **89**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **92 open; processing after legacy completion; 544 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **89 open; processing after legacy completion; 547 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -40,6 +40,12 @@ The fourth 2021-05-15 GETTR recording (`SC_GWINS_LIST2_24_20210515_4`) now has a
 The second 2021-05-16 GETTR recording (`SC_GWINS_LIST2_24_20210516_2`) now has an exact-part YouTube embed linked from GWINS page 22949. Its title continues a post-livestream story. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 137 seconds, but its iframe returned 403 and the detail page self-redirected.
 
 The third 2021-05-16 GETTR recording (`SC_GWINS_LIST2_24_20210516_3`) now has an exact-part YouTube embed linked from GWINS page 22950. Its title discusses the yellow suit and adult jokes, distinct from the second same-day post. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 594 seconds, but its iframe returned 403 and the detail page self-redirected.
+
+The third 2021-05-29 GETTR recording (`SC_GWINS_LIST2_23_20210529_3`) now has an exact-part YouTube embed linked from GWINS page 23010. Its title identifies a Snow video, distinct from the other same-day posts. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 19 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
+
+The fourth 2021-05-29 GETTR recording (`SC_GWINS_LIST2_23_20210529_4`) now has an exact-part YouTube embed linked from GWINS page 23011. Its title describes cooking Shandong chicken, distinct from the third same-day post. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 26 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
+
+The first 2021-05-31 GETTR recording (`SC_GWINS_LIST2_23_20210531_1`) now has an exact-part YouTube embed linked from GWINS page 23013. Its title concerns CCP collapse and the New Federal State anniversary. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 588 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
 
 The first 2021-05-28 GETTR recording (`SC_GWINS_LIST2_23_20210528_1`) now has an exact-part YouTube embed linked from GWINS page 23007. Its title concerns cryptocurrency and GTV stock questions. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 587 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
 
