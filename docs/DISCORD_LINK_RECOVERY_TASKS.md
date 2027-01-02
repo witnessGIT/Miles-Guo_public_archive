@@ -5,9 +5,9 @@ A reachable archive or detail page is not counted as a direct playback URL.
 
 ## Queue summary
 
-- Open tasks: **98**
+- Open tasks: **95**
 - Legacy canonical LIVE_ tasks: **15 concluded unresolved; 0 open**
-- VIDEO/source-candidate tasks: **98 open; processing after legacy completion; 538 recovered and 3 unresolved in the current deferred phase**
+- VIDEO/source-candidate tasks: **95 open; processing after legacy completion; 541 recovered and 3 unresolved in the current deferred phase**
 - Every task preserves its current archive/detail links and requires exact identity evidence.
 - An exhaustive search with no result stays `unresolved`; it is not labelled media-missing.
 
@@ -40,6 +40,12 @@ The fourth 2021-05-15 GETTR recording (`SC_GWINS_LIST2_24_20210515_4`) now has a
 The second 2021-05-16 GETTR recording (`SC_GWINS_LIST2_24_20210516_2`) now has an exact-part YouTube embed linked from GWINS page 22949. Its title continues a post-livestream story. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 137 seconds, but its iframe returned 403 and the detail page self-redirected.
 
 The third 2021-05-16 GETTR recording (`SC_GWINS_LIST2_24_20210516_3`) now has an exact-part YouTube embed linked from GWINS page 22950. Its title discusses the yellow suit and adult jokes, distinct from the second same-day post. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 594 seconds, but its iframe returned 403 and the detail page self-redirected.
+
+The third 2021-05-26 GETTR recording (`SC_GWINS_LIST2_23_20210526_3`) now has an exact-part YouTube embed linked from GWINS page 22992. Its title concerns exercise and perseverance, distinct from the other same-day posts. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 122 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
+
+The second 2021-05-27 GETTR recording (`SC_GWINS_LIST2_23_20210527_2`) now has an exact-part YouTube embed linked from GWINS page 22996. Its title concerns a warmup exercise, distinct from the later same-day news post. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 51 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
+
+The third 2021-05-27 GETTR recording (`SC_GWINS_LIST2_23_20210527_3`) now has an exact-part YouTube embed linked from GWINS page 22997. Its title discusses news after a day of meetings. YouTube oEmbed and the embed endpoint returned HTTP 200. The matching Rumble oEmbed reports 227 seconds, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
 
 The 2021-05-25 GNEWS64 awards recording (`SC_GWINS_LIST2_23_20210525_1`) now has an exact-part Odysee embed linked from GWINS page 22987. Odysee metadata identifies `20210525_1` and reports 18,201 seconds; its detail and embed pages returned HTTP 200. The matching Rumble oEmbed reports the same duration, but its iframe GET returned 403 (HEAD 200) and the detail page self-redirected.
 
